@@ -1,0 +1,38 @@
+name: CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Python dependencies
+        run: pip install sympy pytest
+
+      - name: Run zero-float AST-audited verification suite & pytest
+        run: |
+          python -W error scripts/verify_canonical_stiefel_lie_sync.py
+          pytest -q
+
+      - name: Install Lean 4.36.0 via elan
+        run: |
+          curl https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh -sSf | sh -s -- -y --default-toolchain leanprover/lean4:v4.36.0
+          echo "$HOME/.elan/bin" >> $GITHUB_PATH
+
+      - name: Compile Lean 4.36.0 formalization & audit axioms
+        working-directory: lean
+        run: |
+          lean -DwarningAsError=true -o CanonicalStiefelLieSync.olean CanonicalStiefelLieSync.lean
+          LEAN_PATH=. lean -DwarningAsError=true AuditAxioms.lean | tee audit.out
+          ! grep -E "sorryAx|Classical\.choice|ofReduceBool|trustCompiler" audit.out
