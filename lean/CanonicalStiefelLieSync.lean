@@ -8,7 +8,8 @@
   Author: Lluis Eriksson (with Google Antigravity)
   License: MIT
   Target: Lean 4.36.0 with `-DwarningAsError=true`
-  Axioms: ZERO sorryAx, ZERO Classical.choice, ZERO Quot.sound, ZERO ofReduceBool.
+  Axioms: ZERO sorryAx, ZERO Classical.choice, ZERO ofReduceBool, ZERO trustCompiler
+          (2 zero-axiom, 7 [propext]-only, 9 [propext, Quot.sound] via Int linear arithmetic).
 -/
 
 namespace CanonicalStiefelLieSync
@@ -58,7 +59,7 @@ private def qk : ZQ := ⟨0, 0, 0, 1⟩
 
 -- ============================================================================
 -- SECTION 1: PURE-CONSTRUCTIVE 4-VARIABLE INTEGER POLYNOMIAL NORMALIZER
--- (Zero Classical.choice, zero Quot.sound, pure structural recursion)
+-- (Zero Classical.choice, pure structural recursion)
 -- ============================================================================
 
 private inductive Cmp where

@@ -59,7 +59,7 @@
 \newcommand{\diag}{\operatorname{diag}}
 
 \title{\textbf{The Canonical Stiefel--Lie Synchronization Dichotomy:\\
-Complete Resolution of Simply-Connected Real and Quaternionic Stiefel Manifolds, Complex Stiefel Bounds, and the Exact $\mathrm{SU}(4)\to\mathrm{SU}(5)$ Center-Trap Phase Transition}}
+Nonlinear Real and Quaternionic Stiefel Benignness ($\mathrm{St}_{\mathbb{R}}$, $\mathrm{St}_{\mathbb{H}}$, $\mathrm{Sp}(d)$), Complex Stiefel Bounds, and the Exact $\mathrm{SU}(4)\to\mathrm{SU}(5)$ Center-Trap Phase Transition}}
 
 \author{Lluis Eriksson\\
 \normalsize Independent Researcher, \"Ostersund, Sweden\\
@@ -72,9 +72,9 @@ Complete Resolution of Simply-Connected Real and Quaternionic Stiefel Manifolds,
 \maketitle
 
 \begin{abstract}
-When does a nonconvex pairwise synchronization energy $F_\varphi(X)$ with edge potential $\varphi(\RePart\tr(X_i^* X_j))$ on a compact Stiefel manifold $\St_{\F}(r,d)$ ($\F\in\{\R,\C,\HH\}$, Dyson index $\beta\in\{1,2,4\}$) or compact classical Lie group ($\SO(d)$, $\U(d)$, $\SU(d)$, $\Sp(d)$) admit no spurious local maxima on any connected graph? On real Stiefel manifolds $\St_{\R}(r,d)$, Markdahl, Thunberg, and Gon\c{c}alves (2020) proved almost-global synchronization for $r \le \frac{2}{3}d - 1$, leaving open the entire simply-connected regime $\frac{2}{3}d - 1 < r \le d - 2$ below the topological barrier $r = d - 1$ ($\SO(d)$, $\pi_1 = \Z_2$). Simultaneously, the multiply-connected obstruction theorem (Markdahl, 2021) motivated the natural question of whether every simply-connected compact Lie group ($\pi_1 = 0$, such as $\SU(d)$ and $\Sp(d)$) has a benign synchronization landscape ($\mu_c = 0$).
+When does a nonconvex pairwise synchronization energy $F_\varphi(X)$ with edge potential $\varphi(\RePart\tr(X_i^* X_j))$ on a compact Stiefel manifold $\St_{\F}(r,d)$ ($\F\in\{\R,\C,\HH\}$, Dyson index $\beta\in\{1,2,4\}$) or compact classical Lie group ($\SO(d)$, $\U(d)$, $\SU(d)$, $\Sp(d)$) admit no spurious local maxima on any connected graph? On real Stiefel manifolds $\St_{\R}(r,d)$ with linear coupling $\varphi(t)=t$, Markdahl, Thunberg, and Gon\c{c}alves (2020) proved almost-global synchronization for $r \le \frac{2}{3}d - 1$, and McRae and Boumal (2024) established benignness for all $r \le d - 2$. However, a unified theory covering nonlinear convex interactions $\varphi$ (such as Transformer attention $\varphi(t)=e^{\gamma t}$), complex and quaternionic Stiefel manifolds $\St_{\C}(r,d)$, $\St_{\HH}(r,d)$, and simply-connected compact Lie groups ($\pi_1=0$, namely $\Sp(d)$ and $\SU(d)$) has remained absent.
 
-We resolve both questions via a single canonical-metric conformal-Hessian mechanism and discover a sharp discontinuous phase transition inside $\SU(d)$. Specifically:
+We provide a unified canonical-metric conformal-Hessian framework across all three associative division algebras and establish a sharp discontinuous phase transition inside $\SU(d)$. Specifically:
 \begin{enumerate}[leftmargin=1.5em,itemsep=2pt]
 \item \textbf{Master Canonical-Metric Conformal-Hessian Identity:} Evaluating the second variation along the canonical-metric tangent vector fields $Z_X(A) = A - X A^* X \in T_X\St_{\F}(r,d)$ over an orthonormal basis $\{A_\alpha\}$ of $\F^{d\times r}$ cancels the ambient Frobenius term $(r - \|X^* Y\|_F^2)$ identically:
 \begin{multline*}
@@ -83,12 +83,12 @@ We resolve both questions via a single canonical-metric conformal-Hessian mechan
   - 4\,\delta_{\beta,2}\,\big(\ImPart\tr(X^* Y)\big)^2,
 \end{multline*}
 where $\Delta = r - \RePart\tr(X^* Y) = \frac{1}{2}\|X-Y\|_F^2$. The vanishing of $(\ImPart\tr M)^2$ at $\beta = 4$ is forced algebraically by quaternion non-commutativity ($\sum_{e\in\{1,i,j,k\}} e u \bar{e} = 4\RePart(u)$).
-\item \textbf{Complete Resolution of $\St_{\R}(r,d)$, $\St_{\HH}(r,d)$, and $\Sp(d)$:} For every connected positively weighted graph and every $C^2$ strictly increasing convex $\varphi$ ($\varphi'>0$, $\varphi''\ge 0$, including $\varphi(t)=t$ and Transformer-type $\varphi(t)=e^{\gamma t}$), every non-synchronized critical point is a strict saddle on \emph{all} simply-connected real Stiefel manifolds $\St_{\R}(r,d)$ ($1\le r\le d-2$, closing the entire Markdahl--Thunberg--Gon\c{c}alves gap up to $\SO(d)$) and on \emph{all} quaternionic Stiefel manifolds $\St_{\HH}(r,d)$ ($1\le r\le d$), including \emph{every} compact symplectic Lie group $\Sp(d) = \St_{\HH}(d,d)$ ($d\ge 1$). For real-analytic $\varphi$, continuous-time Riemannian gradient flow converges almost globally, proving $\mu_c(\St_{\R}(r,d)) = 0 \iff r \le d - 2$ and $\mu_c(\St_{\HH}(r,d)) = \mu_c(\Sp(d)) = 0$ for all $1\le r\le d$.
-\item \textbf{Complex Stiefel Cauchy--Schwarz Bound:} Under the Euclidean-metric field ($\lambda=1$) on $\St_{\C}(r,d)$, substituting $|\tr M|^2 \le r\|M\|_F^2$ cancels $\|M\|_F^2$ identically and yields $T_2^{(1)}(X,Y) \ge 2(2d-3r)\Delta + 2\Delta^2 > 0$, proving $\mu_c(\St_{\C}(r,d)) = 0$ for all $1\le r\le \frac{2}{3}d$ (including the sharp boundary $3r = 2d$).
-\item \textbf{Universal Benignness of $\SU(2)$, $\SU(3)$, and Critical Knife-Edge $\SU(4)$:} Computing the exact $\su(d)$-projected conformal-Hessian trace $T_{\SU(d)}(U,V)$ yields: (a) on $\SU(3)$, the Steiner deltoid cone inequality $3S^2 \le (3-C)^2$ proves $T_{\SU(3)}(U,V) \ge \frac{2}{3}(3-C) + \frac{4}{9}(3-C)^2 > 0$, establishing $\mu_c(\SU(3)) = 0$; (b) on $\SU(4)$, an exact $9$-term sum-of-squares identity in half-angle cosines proves $T_{\SU(4)}(U,V) \ge 0$ globally with equality if and only if $U^*V \in \{I_4, \pm i I_4\}$, and every $\Z_4$-center equilibrium is an explicit degenerate cubic saddle (never a local maximum), so $\SU(4)$ admits \emph{zero spurious local maxima} on every connected graph.
+\item \textbf{Nonlinear $\St_{\R}(r,d)$ Benignness ($r\le d-2$) and Universal $\St_{\HH}(r,d)$, $\Sp(d)$ Synchronization:} For every connected positively weighted graph and every $C^2$ strictly increasing convex $\varphi$ ($\varphi'>0$, $\varphi''\ge 0$, including $\varphi(t)=t$ and $\varphi(t)=e^{\gamma t}$), every non-synchronized critical point is a strict saddle with explicit linear+quartic Rayleigh escape bound on \emph{all} simply-connected real Stiefel manifolds $\St_{\R}(r,d)$ ($1\le r\le d-2$, extending McRae--Boumal 2024 to nonlinear convex $\varphi$ via a short coordinate-free proof) and on \emph{all} quaternionic Stiefel manifolds $\St_{\HH}(r,d)$ ($1\le r\le d$), including \emph{every} compact symplectic Lie group $\Sp(d) = \St_{\HH}(d,d)$ ($d\ge 1$). For real-analytic $\varphi$, continuous-time Riemannian gradient flow converges almost globally, proving $\mu_c(\St_{\R}(r,d)) = 0$ ($1\le r\le d-2$) and $\mu_c(\St_{\HH}(r,d)) = \mu_c(\Sp(d)) = 0$ ($\forall\, 1\le r\le d$).
+\item \textbf{Complex Stiefel Cauchy--Schwarz Bound and Dense $\U(d)$ Lower Bound:} Under the Euclidean-metric field ($\lambda=1$) on $\St_{\C}(r,d)$, substituting $|\tr M|^2 \le r\|M\|_F^2$ cancels $\|M\|_F^2$ identically and yields $T_2^{(1)}(X,Y) \ge 2(2d-3r)\Delta + 2\Delta^2 > 0$, proving $\mu_c(\St_{\C}(r,d)) = 0$ for all $1\le r\le \frac{2}{3}d$ (including $3r = 2d$); at $r=d$, the dense blow-up $C_5[K_m]$ certifies $\mu_c(\U(d)) \ge \frac{3}{5}$ for all $d\ge 1$.
+\item \textbf{Strict-Saddle Benignness of $\SU(2)$, $\SU(3)$, and Zero-Local-Max Knife-Edge $\SU(4)$:} From the exact $\su(d)$-projected trace $T_{\SU(d)}(U,V)$: (a) on $\SU(3)$, the Steiner deltoid cone inequality $3S^2 \le (3-C)^2$ proves $T_{\SU(3)}(U,V) \ge \frac{2}{3}(3-C) + \frac{4}{9}(3-C)^2 > 0$, establishing strict-saddle benignness and $\mu_c(\SU(3)) = 0$; (b) on $\SU(4)$, an exact $9$-term sum-of-squares identity in half-angle cosines proves $T_{\SU(4)}(U,V) \ge 0$ globally with equality if and only if $U^*V \in \{I_4, \pm i I_4\}$, and every $\Z_4$-center equilibrium is an explicit degenerate cubic saddle (never a local maximum), so $\SU(4)$ admits \emph{zero spurious local maxima} on every connected graph ($\mu_c^{\mathrm{loc}}(\SU(4)) = 0$, while strict-saddle benignness fails even on $K_n$).
 \item \textbf{Discontinuous $\SU(4)\to\SU(5)$ Center-Trap Phase Transition ($\mu_c(\SU(d)) = 1$ for all $d\ge 5$):} For every $d\ge 5$, every connected graph $G$ on $n\ge 2$ vertices---including the \emph{complete graph} $K_n$---and every $C^2$ strictly increasing $\varphi$ (even arbitrarily convex $\varphi(t)=e^{\gamma t}$), every quarter-circle configuration in the center $Z(\SU(d))=\Z_d$ is a strictly stable spurious local maximum with negative-definite orthogonal Hessian $-L_{\tilde{G}}\otimes I_{\su(d)}$. On $K_n$, there are exactly $k^n-(k-1)^n-1$ distinct such $\SU(d)$-orbits ($k=\lfloor(d-1)/4\rfloor+1\ge 2$), proving $\mu_c(\SU(d)) = 1$ for all $d\ge 5$ and refuting the heuristic that simple connectivity ($\pi_1=0$) ensures benign synchronization.
 \end{enumerate}
-All core algebraic collapse identities, quaternion non-commutativity cancellations, the Steiner deltoid cone proof, the $9$-term $\SU(4)$ sum-of-squares and zero-set classification, exact $\Z[\sqrt{5}]$ arithmetic for $\SU(5)$, and direct rational matrix witnesses are machine-verified in standalone zero-Mathlib Lean~4.36.0 ($18/18$ theorems, $-D\text{warningAsError=true}$, zero \texttt{sorryAx}, zero \texttt{Classical.choice}) and an AST-audited zero-float Python/SymPy suite.
+All core algebraic polynomial identities, quaternion non-commutativity cancellations, the Steiner deltoid cone proof, the $9$-term $\SU(4)$ sum-of-squares and zero-set classification, exact $\Z[\sqrt{5}]$ arithmetic for $\SU(5)$, and direct rational matrix witnesses are machine-verified in standalone zero-Mathlib Lean~4.36.0 ($18/18$ theorems, \texttt{-DwarningAsError=true}, zero \texttt{sorryAx}, zero \texttt{Classical.choice}) and an AST-audited zero-float Python/SymPy suite.
 \end{abstract}
 
 \noindent\textbf{Keywords:} Global synchronization, Stiefel manifolds, special unitary group $\SU(d)$, compact symplectic group $\Sp(d)$, nonconvex optimization landscapes, canonical Riemannian metric, Steiner deltoid, Lean~4 formal verification.
@@ -105,45 +105,46 @@ Over the past decade, a rich landscape theory has emerged for spheres, circles, 
 \begin{itemize}[leftmargin=1.5em,itemsep=2pt]
 \item On spheres $S^{d-1}$, the circle $S^1$ ($d=2$) admits dense twisted traps up to $\mu_c(S^1)\in[11/16, 3/4]$~\cite{Taylor2012,CanaleMonzon2015,LingXuBandeira2019,TownsendStillmanStrogatz2020,KassabovStrogatzTownsend2022,Canale2022}, whereas Markdahl, Thunberg, and Gon\c{c}alves~\cite{Markdahl2018} proved $\mu_c(S^{d-1}) = 0$ for all $d\ge 3$, recently extended to arbitrary increasing convex nonlinear interactions $\varphi$ (including Transformer self-attention $\varphi(t)=e^{\gamma t}$~\cite{Geshkovski2025}) by Criscitiello, Rebjock, McRae, and Boumal~\cite{Criscitiello2026}.
 \item On compact Euclidean Jordan Grassmannians, the author's companion work~\cite{Eriksson2026Jordan} unified all five Jordan--von Neumann--Wigner families via a Peirce conformal-Hessian identity governed by $(\beta-2)$, proving $\mu_c=0$ on all $\mathrm{Gr}_{\C}(r,d)$, $\mathrm{Gr}_{\HH}(r,d)$, and $\mathbb{OP}^2$, while showing a dimension-persistent chasm $\mu_c(\mathrm{Gr}_{\R}(r,d))\ge 15/22$ for $\beta=1$.
-\item On real Stiefel manifolds $\St_{\R}(r,d) = \{X\in\R^{d\times r}: X^\top X = I_r\}$---central to rotation synchronization, attitude control, and non-Abelian Lohe models~\cite{Lohe2009,SarletteSepulchre2009,McRae2025}---Markdahl, Thunberg, and Gon\c{c}alves~\cite{Markdahl2020Stiefel} used ambient Euclidean gradient vector fields to prove $\mu_c(\St_{\R}(r,d)) = 0$ whenever $r \le \frac{2}{3}d - 1$. Meanwhile, Markdahl~\cite{Markdahl2021MultiplyConnected} proved that multiply connected manifolds ($\pi_1(\cM)\neq 0$), including $\SO(d) \cong \St_{\R}(d-1,d)$ ($\pi_1=\Z_2$) and $\U(d) = \St_{\C}(d,d)$ ($\pi_1=\Z$), harbor multistable twisted equilibria on sufficiently long cycle graphs $C_n$.
+\item On real Stiefel manifolds $\St_{\R}(r,d) = \{X\in\R^{d\times r}: X^\top X = I_r\}$---central to rotation synchronization, attitude control, and non-Abelian Lohe models~\cite{Lohe2009,SarletteSepulchre2009,McRae2025}---Markdahl, Thunberg, and Gon\c{c}alves~\cite{Markdahl2020Stiefel} used ambient Euclidean gradient vector fields to prove $\mu_c(\St_{\R}(r,d)) = 0$ for linear coupling whenever $r \le \frac{2}{3}d - 1$, and McRae and Boumal~\cite{McRaeBoumal2024} subsequently established benignness of noiseless linear orthogonal-synchronization relaxations on $\St_{\R}(r,d)$ for all $r \le d - 2$. Meanwhile, Markdahl~\cite{Markdahl2021MultiplyConnected} proved that multiply connected manifolds ($\pi_1(\cM)\neq 0$), including $\SO(d) \cong \St_{\R}(d-1,d)$ ($\pi_1=\Z_2$) and $\U(d) = \St_{\C}(d,d)$ ($\pi_1=\Z$), harbor multistable twisted equilibria on sufficiently long cycle graphs $C_n$ (ruling out universal benignness on all connected graphs).
 \end{itemize}
 
-Two fundamental structural gaps remained completely open:
+Two fundamental structural questions remained open:
 \begin{enumerate}[leftmargin=1.5em,itemsep=2pt]
-\item \textbf{The Stiefel rank gap across $\R,\C,\HH$:} Between Markdahl--Thunberg--Gon\c{c}alves's bound $r\le \frac{2}{3}d - 1$ and the exact topological barrier $r = d - 1$ ($\SO(d)$), every real Stiefel manifold with $\frac{2}{3}d - 1 < r \le d - 2$ is simply connected ($\pi_1(\St_{\R}(r,d)) = 0$). Does $\mu_c(\St_{\R}(r,d)) = 0$ hold all the way up to $r = d - 2$? And what are the exact benign synchronization regimes on complex Stiefel manifolds $\St_{\C}(r,d)$ and quaternionic Stiefel manifolds $\St_{\HH}(r,d)$?
+\item \textbf{Nonlinear Stiefel landscapes across all three division algebras $\R,\C,\HH$:} Does benignness on $\St_{\R}(r,d)$ ($r\le d-2$) extend from linear coupling~\cite{McRaeBoumal2024} to arbitrary strictly increasing convex nonlinear interactions $\varphi$ (such as $\varphi(t)=e^{\gamma t}$), and what are the exact benign regimes on complex Stiefel manifolds $\St_{\C}(r,d)$ and quaternionic Stiefel manifolds $\St_{\HH}(r,d)$?
 \item \textbf{Simply-connected compact Lie groups ($\SU(d)$ and $\Sp(d)$):} Since $\pi_1(\SU(d)) = 0$ ($d\ge 2$) and $\pi_1(\Sp(d)) = 0$ ($d\ge 1$), topological ring obstructions vanish. Do $\SU(d)$ and $\Sp(d)$ globally synchronize on every connected graph for all $d$, or can a non-topological algebraic obstruction create spurious local maxima even on simply connected Lie groups?
 \end{enumerate}
 
 \subsection{Summary of Main Results}
 
-This paper resolves both questions completely and reveals an unexpected dichotomy controlled by two algebraic invariants: the \textbf{canonical-metric vertical scaling} ($\lambda=2$) and the \textbf{discrete center} $Z(G)$ of a compact Lie group (Table~\ref{tab:summary}).
+This paper resolves both questions and reveals an unexpected dichotomy controlled by two algebraic invariants: the \textbf{canonical-metric vertical scaling} ($\lambda=2$) and the \textbf{discrete center} $Z(G)$ of a compact Lie group (Table~\ref{tab:summary}). To keep the $\SU(4)$ knife-edge distinction exact, we write $\mu_c^{\mathrm{loc}}(\cM)$ for the minimum-degree threshold guaranteeing \emph{no spurious local maxima} and $\mu_c^{\mathrm{strict}}(\cM)$ for the stronger \emph{strict-saddle} threshold (they coincide at $0$ for every strictly benign manifold below except $\SU(4)$, where $\mu_c^{\mathrm{loc}}=0$ while $\mu_c^{\mathrm{strict}}=1$).
 
 \begin{table}[t]
 \centering
-\caption{Complete synchronization landscape classification across Stiefel manifolds $\St_{\F}(r,d)$ and compact classical Lie groups ($\varphi$ strictly increasing convex, $\varphi'>0$, $\varphi''\ge 0$).}
+\caption{Synchronization landscape classification across Stiefel manifolds $\St_{\F}(r,d)$ and compact classical Lie groups ($\varphi$ strictly increasing convex, $\varphi'>0$, $\varphi''\ge 0$).}
 \label{tab:summary}
 \footnotesize
 \setlength{\tabcolsep}{4pt}
 \resizebox{\textwidth}{!}{%
 \begin{tabular}{@{}lcccc@{}}
 \toprule
-Manifold $\cM$ & $\pi_1(\cM)$ & Center $Z$ & Landscape Mechanism & Threshold $\mu_c(\cM)$ \\
+Manifold $\cM$ & $\pi_1(\cM)$ & Center $Z$ & Landscape Mechanism & Benignness / Threshold \\
 \midrule
-$\St_{\R}(r,d)$, $1\le r\le d-2$ & $0$ & --- & Canonical $\lambda=2$: $2(d-r-2)\Delta + 2\Delta^2 > 0$ (Thm.~\ref{thm:stiefel-real-quat}) & $\mathbf{0}$ (strict-saddle) \\
-$\St_{\R}(d-1,d)\cong\SO(d)$ ($d\ge 3$) & $\Z_2$ & $\Z_2$ ($2\mid d$) & Topological twist on $C_n$~\cite{Markdahl2021MultiplyConnected}; $T_1^{(2)}<0$ for $\Delta<1$ & $>0$ \\
-$\St_{\C}(r,d)$, $1\le r\le \frac{2}{3}d$ & $0$ & --- & Euclidean $\lambda=1$ + CS: $2(2d-3r)\Delta + 2\Delta^2 > 0$ (Thm.~\ref{thm:stiefel-complex}) & $\mathbf{0}$ (strict-saddle) \\
-$\St_{\C}(d,d)=\U(d)$ & $\Z$ & $S^1$ & Topological $S^1$ twists on $C_n$~\cite{Markdahl2021MultiplyConnected} & $\ge\mu_c(S^1)$ \\
-$\St_{\HH}(r,d)$, $1\le r\le d$ & $0$ & --- & Canonical $\lambda=2$ + $\HH$-noncommutativity: $8(d-r+1)\Delta+8\Delta^2>0$ & $\mathbf{0}$ (strict-saddle) \\
-$\Sp(d) = \St_{\HH}(d,d)$ ($d\ge 1$) & $0$ & $\Z_2$ & Canonical $\lambda=2$: $8\Delta + 8\Delta^2 > 0$ for all $d\ge 1$ (Thm.~\ref{thm:stiefel-real-quat}) & $\mathbf{0}$ (strict-saddle) \\
-$\SU(2)\cong S^3$, $\SU(3)$ & $0$ & $\Z_2, \Z_3$ & Steiner deltoid cone $3S^2\le(3-C)^2$ (Thm.~\ref{thm:su234}) & $\mathbf{0}$ (strict-saddle) \\
-$\SU(4)$ & $0$ & $\Z_4$ & $9$-term SOS $\ge 0$ + exact $\Z_4$-center cubic saddles (Thm.~\ref{thm:su234}) & $\mathbf{0}$ (no local max) \\
-$\SU(d)$, $d\ge 5$ & $0$ & $\Z_d$ & Quarter-circle $\Z_d$-center traps even on $K_n$ (Thm.~\ref{thm:su5-collapse}) & $\mathbf{1}$ (complete collapse) \\
+$\St_{\R}(r,d)$, $1\le r\le d-2$ & $0$ & --- & Canonical $\lambda=2$: $2(d-r-2)\Delta + 2\Delta^2 > 0$ (Thm.~\ref{thm:stiefel-real-quat}) & $\mu_c^{\mathrm{strict}}=\mathbf{0}$ (all convex $\varphi$) \\
+$\St_{\R}(d-1,d)\cong\SO(d)$ ($d\ge 3$) & $\Z_2$ & $\Z_2$ ($2\mid d$) & Cycle traps on $C_n$~\cite{Markdahl2021MultiplyConnected}; $T_1^{(2)}<0$ for $\Delta<1$ & Not all graphs ($S^1$ at $d=2$) \\
+$\St_{\R}(d,d)=\mathrm{O}(d)$ & --- & $\Z_2$ & Disconnected ($2$ components) & $\mu_c^{\mathrm{loc}}=\mathbf{1}$ \\
+$\St_{\C}(r,d)$, $1\le r\le \frac{2}{3}d$ & $0$ & --- & Euclidean $\lambda=1$ + CS: $2(2d-3r)\Delta + 2\Delta^2 > 0$ (Thm.~\ref{thm:stiefel-complex}) & $\mu_c^{\mathrm{strict}}=\mathbf{0}$ (all convex $\varphi$) \\
+$\St_{\C}(d,d)=\U(d)$ & $\Z$ & $S^1$ & Dense $C_5[K_m]$ scalar blow-up (Prop.~\ref{prop:ud-dense}) & $\mu_c^{\mathrm{loc}}\ge \mathbf{3/5}$ \\
+$\St_{\HH}(r,d)$, $1\le r\le d$ & $0$ & --- & Canonical $\lambda=2$ + $\HH$-noncommutativity: $8(d-r+1)\Delta+8\Delta^2>0$ & $\mu_c^{\mathrm{strict}}=\mathbf{0}$ (all convex $\varphi$) \\
+$\Sp(d) = \St_{\HH}(d,d)$ ($d\ge 1$) & $0$ & $\Z_2$ & Canonical $\lambda=2$: $8\Delta + 8\Delta^2 > 0$ for all $d\ge 1$ (Thm.~\ref{thm:stiefel-real-quat}) & $\mu_c^{\mathrm{strict}}=\mathbf{0}$ (all convex $\varphi$) \\
+$\SU(2)\cong S^3$, $\SU(3)$ & $0$ & $\Z_2, \Z_3$ & Steiner deltoid cone $3S^2\le(3-C)^2$ (Thm.~\ref{thm:su234}) & $\mu_c^{\mathrm{strict}}=\mathbf{0}$ (all convex $\varphi$) \\
+$\SU(4)$ & $0$ & $\Z_4$ & $9$-term SOS $\ge 0$ + exact $\Z_4$-center cubic saddles (Thm.~\ref{thm:su234}) & $\mu_c^{\mathrm{loc}}=\mathbf{0}$, $\mu_c^{\mathrm{strict}}=\mathbf{1}$ \\
+$\SU(d)$, $d\ge 5$ & $0$ & $\Z_d$ & Quarter-circle $\Z_d$-center traps even on $K_n$ (Thm.~\ref{thm:su5-collapse}) & $\mu_c^{\mathrm{loc}}=\mathbf{1}$ (complete collapse) \\
 \bottomrule
 \end{tabular}}
 \end{table}
 
 \begin{enumerate}[leftmargin=1.5em,itemsep=2pt]
-\item \textbf{The Canonical-Metric Miracle on $\St_{\R}(r,d)$ and $\St_{\HH}(r,d)$ (Theorems~\ref{thm:master-stiefel} and~\ref{thm:stiefel-real-quat}):} Markdahl, Thunberg, and Gon\c{c}alves~\cite{Markdahl2020Stiefel} averaged the Riemannian Hessian along the Euclidean-metric gradient fields $Z_X^{(1)}(A) = A - \frac{1}{2}X(X^\top A + A^\top X)$ ($\lambda=1$), which produces a negative Frobenius penalty $-\frac{r+2}{2}(r - \|M\|_F^2)$ that stalls at $r \le \frac{2}{3}d - 1$. Replacing $\lambda=1$ by the \emph{canonical-metric} gradient field $Z_X^{(2)}(A) = A - X A^* X$ ($\lambda=2$) causes the $(r - \|M\|_F^2)$ penalty to \emph{vanish identically} across all three division algebras $\F\in\{\R,\C,\HH\}$. For $\R$, this collapses the trace to $2(d-r-2)\Delta + 2\Delta^2$, immediately proving $\mu_c(\St_{\R}(r,d)) = 0$ for all $1\le r\le d-2$. For $\HH$, quaternion non-commutativity simultaneously annihilates the imaginary trace $(\ImPart\tr M)^2$, collapsing the trace to $8(d-r+1)\Delta + 8\Delta^2 > 0$ for \emph{all} $1\le r\le d$, including every compact symplectic group $\Sp(d)$ ($d\ge 1$).
+\item \textbf{The Canonical-Metric Miracle on $\St_{\R}(r,d)$ and $\St_{\HH}(r,d)$ (Theorems~\ref{thm:master-stiefel} and~\ref{thm:stiefel-real-quat}):} Replacing the Euclidean-metric gradient field $Z_X^{(1)}(A) = A - \frac{1}{2}X(X^* A + A^* X)$ ($\lambda=1$)~\cite{Markdahl2020Stiefel} by the \emph{canonical-metric} gradient field $Z_X^{(2)}(A) = A - X A^* X$ ($\lambda=2$) causes the negative Frobenius penalty $(r - \|M\|_F^2)$ to \emph{vanish identically} across all three division algebras $\F\in\{\R,\C,\HH\}$. For $\R$, this collapses the trace to $2(d-r-2)\Delta + 2\Delta^2$, giving a five-line proof of strict-saddle benignness for all $1\le r\le d-2$ that extends McRae--Boumal~\cite{McRaeBoumal2024} to arbitrary $C^2$ strictly increasing convex $\varphi$ with an explicit linear+quartic escape bound. For $\HH$, quaternion non-commutativity simultaneously annihilates the imaginary trace $(\ImPart\tr M)^2$, collapsing the trace to $8(d-r+1)\Delta + 8\Delta^2 > 0$ for \emph{all} $1\le r\le d$, including every compact symplectic group $\Sp(d)$ ($d\ge 1$).
 \item \textbf{Complex Stiefel Cauchy--Schwarz Cancellation (Theorem~\ref{thm:stiefel-complex}):} On $\St_{\C}(r,d)$, the commutative imaginary center $i\in Z(\C)$ introduces $-4(\ImPart\tr M)^2$ at $\lambda=2$; reverting to the Euclidean field ($\lambda=1$) and substituting Cauchy--Schwarz $|\tr M|^2 \le r\|M\|_F^2$ cancels $\|M\|_F^2$ identically, proving $\mu_c(\St_{\C}(r,d)) = 0$ for all $1\le r\le \frac{2}{3}d$ (strictly sharper than the real Euclidean bound and including $3r = 2d$, e.g.\ $\St_{\C}(2,3)$).
 \item \textbf{Exact $\SU(2,3,4) \to \SU(d\ge 5)$ Center-Trap Phase Transition (Theorems~\ref{thm:su234} and~\ref{thm:su5-collapse}):} On $\SU(d)$, projecting ambient linear fields onto $\su(d)$ yields an exact closed-form trace $T_{\SU(d)}(U,V)$. For $\SU(3)$, the eigenvalues lie inside the Steiner deltoid $\Delta(C,S)\ge 0$, which we prove algebraically lies inside the cone $3S^2 \le (3-C)^2$, yielding $T_{\SU(3)} \ge \frac{2}{3}(3-C) + \frac{4}{9}(3-C)^2 > 0$ and $\mu_c(\SU(3))=0$. For $\SU(4)$, passing to half-angle cosines $(x,y,z)\in[-1,1]^3$ transforms $T_{\SU(4)}$ into an exact $9$-term sum of squares vanishing if and only if $U^*V\in\{I_4,\pm iI_4\}$, while a direct cubic perturbation along $\diag(3,-1,-1,-1)$ proves every $\Z_4$-center configuration is a degenerate cubic saddle, ruling out all spurious local maxima on $\SU(4)$. At $d = 5$, however, the center generator $\omega I_5 = e^{2\pi i/5}I_5\in Z(\SU(5))$ crosses into the open right half-plane ($\cos(2\pi/5)=\frac{\sqrt{5}-1}{4}>0$), instantaneously generating $k^n-(k-1)^n-1$ strictly stable spurious local maxima even on the complete graph $K_n$ for every $C^2$ strictly increasing $\varphi$, collapsing $\mu_c(\SU(d))$ discontinuously from $0$ to $1$ for all $d\ge 5$.
 \end{enumerate}
@@ -264,7 +265,7 @@ We evaluate each of the four sums over the standard basis $A = e_\mu E_{pq}$ ($1
 \sum_{p,q=1}^r \sum_{\mu=0}^{\beta-1} \RePart\tr\!\big(e_\mu E_{pq}\, M\, \overline{e_\mu} E_{qp}\, M\big)
 = \sum_{p,q=1}^r \RePart\!\left(\Big(\sum_{\mu=0}^{\beta-1} e_\mu\, M_{qq}\, \overline{e_\mu}\Big) M_{pp}\right),
 \]
-where we used $\tr(E_{pq} M E_{qp} M) = M_{qq} M_{pp}$ and the cyclic property $\RePart(a b) = \RePart(b a)$ over $\HH$ to bring $e_\mu$ and $\overline{e_\mu}$ around $M_{qq}$!
+since directly $\tr(e_\mu E_{pq} M \overline{e_\mu} E_{qp} M) = e_\mu M_{qq} \overline{e_\mu} M_{pp}$!
 \end{itemize}
 Now apply Lemma~\ref{lem:div-avg} to $\sum_{\mu=0}^{\beta-1} e_\mu M_{qq} \overline{e_\mu}$:
 \begin{itemize}[leftmargin=1.5em,itemsep=1pt]
@@ -306,10 +307,11 @@ Then:
 both strictly positive, for $\St_{\R}(r,d)$ and $\St_{\HH}(r,d)$ respectively, where $\varphi'_{ij} := \varphi'(\langle X_i, X_j\rangle) > 0$.
 \item \textbf{Almost-global convergence:} If in addition $\varphi$ is real-analytic on $[-r,r]$, then continuous-time Riemannian gradient flow $\dot{X}_i = \grad_{X_i} F_\varphi(X)$ converges to a synchronized configuration $X_1=\dots=X_n$ from Lebesgue-almost every initial condition in $\cM^n$. Consequently,
 \[
-\mu_c(\St_{\R}(r,d)) = 0 \iff 1\le r\le d-2,
+\mu_c^{\mathrm{strict}}(\St_{\R}(r,d)) = 0 \quad (1\le r\le d-2),
 \qquad
-\mu_c(\St_{\HH}(r,d)) = \mu_c(\Sp(d)) = 0 \quad (\forall\, 1\le r\le d).
+\mu_c^{\mathrm{strict}}(\St_{\HH}(r,d)) = \mu_c^{\mathrm{strict}}(\Sp(d)) = 0 \quad (\forall\, 1\le r\le d).
 \]
+Moreover, $\St_{\R}(r,d)$ is universally benign across \emph{all} connected graphs if and only if $1\le r\le d-2$ (at $r=d-1$, $\St_{\R}(1,2)=S^1$ and $\St_{\R}(d-1,d)\cong\SO(d)$ for $d\ge 3$ harbor multistable twisted equilibria on cycles $C_n$~\cite{Markdahl2021MultiplyConnected}; at $r=d$, $\mathrm{O}(d)$ is disconnected so $\mu_c^{\mathrm{loc}}(\mathrm{O}(d))=1$).
 \end{enumerate}
 \end{theorem}
 \begin{proof}
@@ -320,11 +322,11 @@ At any non-synchronized critical point $X\in\cM^n$, connectivity of $G$ guarante
 \]
 By Theorem~\ref{thm:master-stiefel}: for $\St_{\R}(r,d)$ with $r\le d-2$, $T_1^{(2)} = 2(d-r-2)\Delta + 2\Delta^2 \ge 2\Delta^2 > 0$; for $\St_{\HH}(r,d)$ with $r\le d$, $T_4^{(2)} = 8(d-r+1)\Delta + 8\Delta^2 \ge 8\Delta + 8\Delta^2 > 0$. Dividing by the total squared tangent norm $\sum_{i=1}^n \sum_\alpha \|Z_{X_i}^{(2)}(A_\alpha)\|_F^2 = n r(\beta(d+r)+2\beta-4)$ (equation~\eqref{eq:master-norm}) and using $\Delta = \frac{1}{2}\|X_i - X_j\|_F^2$ produces the Rayleigh quotient bounds~\eqref{eq:stiefel-rayleigh} (note the common factor $4$ cancels between numerator and denominator for $\beta=4$).
 
-For (2), when $\varphi$ is real-analytic, $F_\varphi$ is real-analytic on the compact real-analytic manifold $\cM^n$; by the \L{}ojasiewicz gradient inequality~\cite{AbsilMahonyAndrews2005}, every gradient-flow trajectory converges to a single critical point. Since every non-synchronized critical point has at least one strictly positive Hessian eigenvalue, the center--stable manifold theorem on compact Riemannian manifolds~\cite{Shub1987,Markdahl2018} implies that the set of initial conditions converging to non-synchronized equilibria has Riemannian measure zero. Finally, for $\St_{\R}(d-1,d)\cong\SO(d)$ ($d\ge 3$), $\pi_1(\SO(d))=\Z_2$ yields multistable twisted equilibria on cycles $C_n$~\cite{Markdahl2021MultiplyConnected} (and indeed $T_1^{(2)} = 2\Delta(\Delta-1) < 0$ for $0<\Delta<1$, Lean~4 Theorem~3), establishing the sharp equivalence $\mu_c(\St_{\R}(r,d))=0 \iff r\le d-2$.
+For (2), when $\varphi$ is real-analytic, $F_\varphi$ is real-analytic on the compact real-analytic manifold $\cM^n$; by the \L{}ojasiewicz gradient inequality~\cite{AbsilMahonyAndrews2005}, every gradient-flow trajectory converges to a single critical point. Because every non-synchronized critical point $p\in \mathcal{S} := \{X\in\cM^n : \grad F_\varphi(X)=0,\; X \text{ non-synchronized}\}$ has at least one strictly positive Hessian eigenvalue, the local center--stable manifold theorem~\cite{Shub1987} yields an open neighborhood $U_p\ni p$ whose set of trajectories staying in $U_p$ lies in a lower-dimensional embedded submanifold (hence measure zero); covering the second-countable set $\mathcal{S}$ by countably many such neighborhoods $\{U_{p_k}\}_{k\ge 1}$ and taking preimages under the flow diffeomorphisms $\Phi_{-m}$ ($m\in\mathbb{N}$) shows that the stable set of $\mathcal{S}$ has Riemannian measure zero~\cite{Markdahl2018}. Finally, universal benignness fails at $r=d-1$ ($\SO(d)$, $d\ge 3$, and $S^1$ at $d=2$) via cycle-graph twisted equilibria~\cite{Markdahl2021MultiplyConnected} (note that $T_1^{(2)}=2\Delta(\Delta-1)<0$ for $0<\Delta<1$, Lean~4 Theorem~3, shows where the canonical-field certificate breaks down) and at $r=d$ because $\mathrm{O}(d)$ has two connected components (assigning $\pm I_d$ across any cut of $K_n$ gives a strictly stable local maximum, $\mu_c^{\mathrm{loc}}(\mathrm{O}(d))=1$).
 \end{proof}
 
-\begin{remark}[Closing Markdahl--Thunberg--Gon\c{c}alves (2020)]
-For $\St_{\R}(r,d)$, the Euclidean gradient field ($\lambda=1$) produces $T_1^{(1)} = (2d-r-1)\Delta - \frac{r+2}{2}(r-\|M\|_F^2) - \frac{1}{2}(r^2-(\tr M)^2)$, which stays positive only for $r \le \frac{2}{3}d - 1$~\cite{Markdahl2020Stiefel}. Merely switching the test field from $\lambda=1$ to the canonical-metric field $\lambda=2$ eliminates the $(r-\|M\|_F^2)$ penalty completely and upgrades the benign regime from $r\le \frac{2}{3}d - 1$ to the optimal topological boundary $r\le d-2$ (Fig.~\ref{fig:stiefel-diagram}).
+\begin{remark}[Relation to Markdahl--Thunberg--Gon\c{c}alves (2020) and McRae--Boumal (2024)]
+For linear coupling $\varphi(t)=t$ on $\St_{\R}(r,d)$, Markdahl, Thunberg, and Gon\c{c}alves~\cite{Markdahl2020Stiefel} averaged the Euclidean field ($\lambda=1$) and proved benignness for $r \le \frac{2}{3}d - 1$, while McRae and Boumal~\cite{McRaeBoumal2024} established benignness for all $r\le d-2$ via orthogonal-synchronization relaxation analysis. Theorem~\ref{thm:stiefel-real-quat} recovers $r\le d-2$ in five lines via the canonical-metric field $\lambda=2$, extends it to \emph{all} $C^2$ strictly increasing convex nonlinear interactions $\varphi$ with an explicit linear+quartic escape bound, and unifies it directly with the quaternionic Stiefel and symplectic group theorem ($\St_{\HH}(r,d)$, $\Sp(d)$ for all $1\le r\le d$; Fig.~\ref{fig:stiefel-diagram}).
 \end{remark}
 
 \begin{theorem}[Complex Stiefel $\St_{\C}(r,d)$: Euclidean Cauchy--Schwarz Bound $r\le \frac{2}{3}d$]\label{thm:stiefel-complex}
@@ -364,6 +366,15 @@ T_2^{(1)}(X,Y) \ge (4d-2r)\Delta - 2\big(r^2 - (\RePart\tr M)^2\big)
 (certified in Lean~4 Theorem~7). When $3r \le 2d$ and $X\neq Y$ ($\Delta > 0$), $T_2^{(1)}(X,Y) \ge 2\Delta^2 > 0$, completing the proof as in Theorem~\ref{thm:stiefel-real-quat}.
 \end{proof}
 
+\begin{proposition}[Dense-Graph Lower Bound $\mu_c^{\mathrm{loc}}(\U(d)) \ge \frac{3}{5}$]\label{prop:ud-dense}
+For every $d\ge 1$ and $m\ge 1$, the unweighted $5$-cluster blow-up $C_5[K_m]$ ($N = 5m$ vertices, $(3m-1)$-regular, edge density $(3m-1)/(5m-1)\to \frac{3}{5}$) admits a strictly stable spurious local maximum $U_v = e^{2\pi i r(v)/5} I_d \in \U(d)$ ($r(v)\in\{0,1,2,3,4\}$) of linear synchronization $F(U) = \sum_{\{u,v\}\in E}\RePart\tr(U_u^* U_v)$, proving $\mu_c^{\mathrm{loc}}(\U(d)) \ge \frac{3}{5}$ uniformly for all $d\ge 1$.
+\end{proposition}
+\begin{proof}
+At $U_v = e^{2\pi i r(v)/5} I_d$, each vertex has $m-1$ intra-cluster neighbors ($0$-shift) and $2m$ inter-cluster neighbors ($\pm 2\pi/5$-shifts), so $U_v^*\sum_{u\sim v} U_u = ((m-1) + 2m\cos\frac{2\pi}{5}) I_d$ is real scalar (hence $\grad F(U) = 0$). Decomposing any tangent perturbation $X_v\in\ufrak(d)$ orthogonally as $X_v = i c_v I_d + Y_v$ ($c_v\in\R$, $Y_v\in\su(d)$) decouples the Hessian identically into:
+(i) the $U(1)$ scalar block $d\cdot \Hess_{S^1}(\theta)[c,c]$, whose intra-cluster eigenvalues are $-m(1 + 2\cos\frac{2\pi}{5}) < 0$ and whose non-zero inter-cluster Fourier eigenvalues ($k=1,2,3,4$) are $2m\cos\frac{2\pi}{5}(\cos\frac{2\pi k}{5} - 1) < 0$ (since $\cos\frac{2\pi}{5} = \frac{\sqrt{5}-1}{4} > 0$, Lean~4 Theorem~17); and
+(ii) the $\su(d)$ block $-\sum_{\{u,v\}\in E}\cos(\theta_v-\theta_u)\|Y_v - Y_u\|_F^2 = -\langle Y, (L_{\tilde{G}}\otimes I_{\su(d)})Y\rangle$, where every edge weight $\cos(\theta_v-\theta_u)\in\{1, \cos\frac{2\pi}{5}\}$ is strictly positive. Thus $\Hess F(U)$ has nullspace of dimension exactly $d^2 = \dim_{\R}\U(d)$ (global left-multiplication) and is strictly negative definite orthogonally.
+\end{proof}
+
 \begin{figure}[t]
 \centering
 \begin{tikzpicture}
@@ -382,7 +393,7 @@ T_2^{(1)}(X,Y) \ge (4d-2r)\Delta - 2\big(r^2 - (\RePart\tr M)^2\big)
     tick label style={font=\footnotesize},
     label style={font=\small},
 ]
-% Shade newly closed real Stiefel gap: 2d/3 - 1 < r <= d - 2
+% Shade nonlinear St_R extension: 2d/3 - 1 < r <= d - 2
 \addplot[fill=green!22, draw=none, domain=3:12, forget plot] {x - 2} \closedcycle;
 \addplot[fill=white, draw=none, domain=3:12, forget plot] {2*x/3 - 1} \closedcycle;
 % Shade Markdahl 2020 region: r <= 2d/3 - 1
@@ -393,23 +404,23 @@ T_2^{(1)}(X,Y) \ge (4d-2r)\Delta - 2\big(r^2 - (\RePart\tr M)^2\big)
 \addlegendentry{$\St_{\HH}(r,d)$ ($\beta=4$): $\mu_c=0$ for \emph{all} $r\le d$, incl.\ $\Sp(d)$ (Thm.~\ref{thm:stiefel-real-quat})}
 
 \addplot[red!80!black, thick, dashed, domain=2:12] {x - 1};
-\addlegendentry{Topological barrier $r = d-1$: $\St_{\R}(d-1,d)\cong\SO(d)$ ($\pi_1=\Z_2$, $\mu_c>0$)}
+\addlegendentry{Topological barrier $r = d-1$: $\St_{\R}(d-1,d)\cong\SO(d)$ ($\pi_1=\Z_2$, $C_n$ traps)}
 
 \addplot[green!55!black, ultra thick, domain=3:12] {x - 2};
-\addlegendentry{$\St_{\R}(r,d)$ ($\beta=1$, $\lambda=2$): $\mu_c=0$ for \emph{all} $r\le d-2$ (Thm.~\ref{thm:stiefel-real-quat})}
+\addlegendentry{$\St_{\R}(r,d)$ ($\beta=1$, $\lambda=2$): nonlinear convex $\varphi$ benign for $r\le d-2$ (Thm.~\ref{thm:stiefel-real-quat})}
 
 \addplot[orange!85!black, very thick, dotted, domain=2:12] {2*x/3};
 \addlegendentry{$\St_{\C}(r,d)$ ($\beta=2$, $\lambda=1$): $\mu_c=0$ for $r\le \frac{2}{3}d$ (Thm.~\ref{thm:stiefel-complex})}
 
 \addplot[blue!75!black, thick, dashdotted, domain=3:12] {2*x/3 - 1};
-\addlegendentry{Prior real bound: $r\le \frac{2}{3}d - 1$ (Markdahl--Thunberg--Gon\c{c}alves 2020)}
+\addlegendentry{Euclidean $\lambda=1$ real bound: $r\le \frac{2}{3}d - 1$ (Markdahl--Thunberg--Gon\c{c}alves 2020)}
 
-% Annotate newly closed gap
-\node[font=\scriptsize, text=green!40!black, align=center] at (axis cs:10.0, 6.8) {\textbf{Newly closed}\\$\St_{\R}(r,d)$ gap};
-\node[font=\scriptsize, text=blue!60!black, align=center] at (axis cs:9.5, 3.0) {Prior $\St_{\R}$\\benign region};
+% Annotate regions
+\node[font=\scriptsize, text=green!40!black, align=center] at (axis cs:10.0, 6.8) {Canonical $\lambda=2$\\(nonlinear $\varphi$)};
+\node[font=\scriptsize, text=blue!60!black, align=center] at (axis cs:9.5, 3.0) {Euclidean $\lambda=1$\\benign region};
 \end{axis}
 \end{tikzpicture}
-\caption{Global synchronization $(r,d)$ phase diagram for real, complex, and quaternionic Stiefel manifolds. Switching from Euclidean ($\lambda=1$) to canonical-metric ($\lambda=2$) conformal fields closes the entire real Stiefel gap $\frac{2}{3}d - 1 < r \le d - 2$ up to $\SO(d)$ and proves universal global synchronization for all $\St_{\HH}(r,d)$ and $\Sp(d)$ ($r=d$).}
+\caption{Global synchronization $(r,d)$ phase diagram for real, complex, and quaternionic Stiefel manifolds. Switching from Euclidean ($\lambda=1$) to canonical-metric ($\lambda=2$) conformal fields extends linear real benignness ($r\le d-2$~\cite{McRaeBoumal2024}) to all strictly increasing convex $\varphi$ and proves universal global synchronization for all $\St_{\HH}(r,d)$ and $\Sp(d)$ ($r=d$).}
 \label{fig:stiefel-diagram}
 \end{figure}
 
@@ -445,7 +456,7 @@ We compute the exact difference $T_{\SU(d)} - T_{\U(d)}$ by expanding $X_U = Y_U
 \[
 \sum_\alpha \RePart\tr\!\big(-c_U^2 M - c_V^2 M + 2 c_U c_V M\big) = -\frac{2C}{d} + \frac{2C^2}{d^2}.
 \]
-\item \emph{Linear cross terms ($c_U Y_U$, $c_V Y_V$, $c_U Y_V$, $c_V Y_U$):} Since $Y_U = \skewop(A)$ has $(Y_U)_{pp} = i b_{pp}$, we get $\sum_\alpha \RePart\tr(-2i c_U Y_U M) = \frac{2}{d}\sum_{p=1}^d \RePart(M_{pp}) = \frac{2C}{d}$ and likewise $\sum_\alpha \RePart\tr(-2i c_V M Y_V) = \frac{2C}{d}$. For the mixed terms $\sum_\alpha 2\RePart\tr((i c_U I_d)^* M Y_V + Y_U^* M (-i c_V I_d))$: by invariance of the sum under $A\mapsto M A$, both halves are equal, and the second half equals
+\item \emph{Linear cross terms ($c_U Y_U$, $c_V Y_V$, $c_U Y_V$, $c_V Y_U$):} Since $Y_U = \skewop(A)$ has $(Y_U)_{pp} = i b_{pp}$, we get $\sum_\alpha \RePart\tr(-2i c_U Y_U M) = \frac{2}{d}\sum_{p=1}^d \RePart(M_{pp}) = \frac{2C}{d}$ and likewise $\sum_\alpha \RePart\tr(-2i c_V M Y_V) = \frac{2C}{d}$. For the mixed terms $\sum_\alpha 2\RePart\tr((-i c_U I_d)^* M Y_V + Y_U^* M (-i c_V I_d))$: by invariance of the sum under $A\mapsto M A$, both halves are equal, and the second half equals
 \[
 \frac{2}{d}\sum_\alpha \ImPart\tr(M^* A)\,\ImPart\tr(Y_U^* M)
 = \frac{1}{d}\sum_\alpha \ImPart\tr(M^* A)\,\ImPart\tr\big((A^* - A) M\big).
@@ -492,9 +503,9 @@ T_{\SU(4)}(U,V)
 with $T_{\SU(4)}(U,V) = 0$ if and only if $U^*V \in \{I_4, +i I_4, -i I_4\}$. Consequently:
 \begin{enumerate}[label=(\roman*),leftmargin=1.5em,itemsep=1pt]
 \item Every non-synchronized critical point of $F_\varphi$ on $\SU(4)$ that is not a $\Z_4$-center configuration with $U_i^* U_j\in\{I_4,\pm i I_4\}$ on every edge is a strict saddle.
-\item If $\varphi\in C^3([-4,4],\R)$ with $\varphi'>0$, every non-synchronized $\Z_4$-center configuration ($U_v = U_0 i^{m_v}$, $m_j - m_i\in\{0,\pm 1\}\pmod 4$) is a degenerate \emph{cubic saddle point} (never a local maximum).
+\item Every non-synchronized $\Z_4$-center configuration ($U_v = U_0 i^{m_v}$, $m_j - m_i\in\{0,\pm 1\}\pmod 4$) is a degenerate \emph{cubic saddle point} (never a local maximum), requiring only $\varphi\in C^1([-4,4],\R)$ with $\varphi'>0$.
 \end{enumerate}
-Hence $\SU(4)$ admits \emph{zero spurious local maxima} on every connected positively weighted graph.
+Hence $\SU(4)$ admits \emph{zero spurious local maxima} on every connected positively weighted graph ($\mu_c^{\mathrm{loc}}(\SU(4)) = 0$), whereas strict-saddle benignness fails even on $K_n$ ($\mu_c^{\mathrm{strict}}(\SU(4)) = 1$).
 \end{enumerate}
 \end{theorem}
 \begin{proof}
@@ -509,15 +520,15 @@ Substituting into~\eqref{eq:su-trace} at $d=3$ gives the exact reduction (Lean~4
 \[
 T_{\SU(3)}(U,V) = \frac{2}{3}(3-C) + \frac{5(3-C)^2 - 3S^2}{9}.
 \]
-Because the characteristic polynomial $z^3 - (C+iS)z^2 + (C-iS)z - 1$ has all three roots on $S^1$, its discriminant (the Steiner deltoid polynomial) is nonnegative:
+Because the characteristic polynomial $p(z) = z^3 - (C+iS)z^2 + (C-iS)z - 1$ has all three roots $z_k = e^{i\theta_k}$ on $S^1$ with $\sum\theta_k\equiv 0\pmod{2\pi}$, its discriminant satisfies $\operatorname{disc}(p) = \prod_{j<k}(e^{i\theta_j}-e^{i\theta_k})^2 = -64\prod_{j<k}\sin^2\frac{\theta_j-\theta_k}{2} \le 0$. Hence the negated discriminant (the Steiner deltoid polynomial) is nonnegative:
 \[
-\Delta_{\SU(3)}(C,S) := 27 - 18(C^2+S^2) - (C^2+S^2)^2 + 8C(C^2 - 3S^2) \ge 0,
+\Delta_{\SU(3)}(C,S) := -\operatorname{disc}(p) = 27 - 18(C^2+S^2) - (C^2+S^2)^2 + 8C(C^2 - 3S^2) \ge 0.
 \]
-and moreover $C = \cos\theta_1 + \cos\theta_2 + \cos(\theta_1+\theta_2) \ge -\frac{3}{2}$ (since $\frac{1}{2}|z_1+z_2+z_3|^2 \ge 0$ and $\min \sum \cos\theta_a = -\frac{3}{2}$). Set $t := 3S^2 - (3-C)^2$. A direct polynomial expansion (Lean~4 Theorem~12) yields the exact factorization
+Moreover, $2C + 3 = |1 + e^{i\theta_1} + e^{-i\theta_2}|^2 = 3 + 2(\cos\theta_1 + \cos\theta_2 + \cos(\theta_1+\theta_2)) \ge 0$, so $C \ge -\frac{3}{2}$. Set $t := 3S^2 - (3-C)^2$, so $3S^2 = (3-C)^2 + t$. Substituting $S^2 = \frac{1}{3}((3-C)^2 + t)$ into $9\Delta_{\SU(3)}(C,S)$ and collecting powers of $t$ yields the exact polynomial identity
 \begin{equation}\label{eq:deltoid-factor}
-9\,\Delta_{\SU(3)}(C,S) = -4(3-C)^2(2C+3)^2 - 4t(2C+3)(C+6) - t^2.
+9\,\Delta_{\SU(3)}(C,S) = -4(3-C)^2(2C+3)^2 - 4t(2C+3)(C+6) - t^2,
 \end{equation}
-Since $2C+3\ge 0$ and $C+6 \ge \frac{9}{2} > 0$, any $t > 0$ would make the right-hand side of~\eqref{eq:deltoid-factor} strictly negative, contradicting $\Delta_{\SU(3)}(C,S)\ge 0$. Thus $t \le 0$, i.e., $3S^2 \le (3-C)^2$ everywhere on $\SU(3)$. Substituting $3S^2 \le (3-C)^2$ gives~\eqref{eq:su3-bound}. Dividing by $n\dim_{\R}\SU(3) = 8n$ yields the strict-saddle bound and almost-global convergence for real-analytic $\varphi$.
+readily verified by expanding the constant term $-4(9-6C+C^2)(4C^2+12C+9) = -16C^4 + 48C^3 + 108C^2 - 216C - 324$ and the linear coefficient $-4(2C^2+15C+18) = -8C^2 - 60C - 72$ (also certified in Lean~4 Theorem~12). Since $2C+3\ge 0$ and $C+6 \ge \frac{9}{2} > 0$, any $t > 0$ would make the right-hand side of~\eqref{eq:deltoid-factor} strictly negative, contradicting $\Delta_{\SU(3)}(C,S)\ge 0$. Thus $t \le 0$, i.e., $3S^2 \le (3-C)^2$ everywhere on $\SU(3)$. Substituting $3S^2 \le (3-C)^2$ gives~\eqref{eq:su3-bound}. Dividing by $n\dim_{\R}\SU(3) = 8n$ yields the strict-saddle bound and almost-global convergence for real-analytic $\varphi$.
 
 \emph{Part 2 ($\SU(4)$).}
 Let the eigenvalues of $M\in\SU(4)$ be $e^{i\theta_1}, e^{i\theta_2}, e^{i\theta_3}, e^{i\theta_4}$ with $\theta_1+\theta_2+\theta_3+\theta_4 = 0$. Define $a = \frac{\theta_1+\theta_2}{2}$, $b = \frac{\theta_1+\theta_3}{2}$, $c = \frac{\theta_1+\theta_4}{2}$, so that
@@ -532,9 +543,9 @@ S = -4\sin a\sin b\sin c \implies S^2 = 16(1-x^2)(1-y^2)(1-z^2),
 and the real second elementary symmetric function $R := e_2 = \sum_{1\le p<q\le 4} e^{i(\theta_p+\theta_q)} = 2(\cos 2a + \cos 2b + \cos 2c) = 4(x^2+y^2+z^2) - 6$. Since $\RePart\tr(M^2) = \RePart(e_1^2 - 2e_2) = C^2 - S^2 - 2R$, substituting into~\eqref{eq:su-trace} at $d=4$ yields
 \begin{align*}
 T_{\SU(4)} &= \frac{5C^2 - 60C + 8R - 4S^2 + 112}{8} \\
-&= 12(x^2+y^2+z^2) - 8(x^2y^2+y^2z^2+z^2x^2) - 30xyz + 18x^2y^2z^2,
+&= 12(x^2+y^2+z^2) - 8(x^2y^2+y^2z^2+z^2x^2) - 30xyz + 18x^2y^2z^2.
 \end{align*}
-which expands identically to the $9$-term sum of squares~\eqref{eq:su4-sos} (certified in Lean~4 Theorem~13).
+Let $s_1 = x^2+y^2+z^2$, $s_2 = x^2y^2+y^2z^2+z^2x^2$, and $p = xyz$. Grouping the three symmetric triples in~\eqref{eq:su4-sos} yields $5(s_1 + s_2 - 6p) + 7(s_1 - 2s_2 + 3p^2) + (s_2 - 3p^2) = 12s_1 - 8s_2 - 30p + 18p^2$, verifying~\eqref{eq:su4-sos} directly by hand (and certified in Lean~4 Theorem~13).
 
 Because every one of the $9$ terms in~\eqref{eq:su4-sos} is nonnegative on $[-1,1]^3$, $T_{\SU(4)} = 0$ holds if and only if all $9$ terms vanish simultaneously (Lean~4 Theorem~14):
 \begin{itemize}[leftmargin=1.5em,itemsep=1pt]
@@ -554,9 +565,9 @@ Now choose the traceless Hermitian generator $H = \diag(3,-1,-1,-1)\in i\,\su(4)
 \RePart\tr\!\big(i e^{i t(c_s - c_r) H}\big) = -\sum_{p=1}^4 \sin\!\big(t(c_s - c_r)\lambda_p\big)
 = \frac{t^3}{6}(c_s - c_r)^3 \tr(H^3) + O(t^5) = 4t^3(c_s - c_r)^3 + O(t^5).
 \]
-Since the first and second derivatives vanish at $t=0$, Taylor expansion of $\varphi$ at $0$ gives
+Since $E_{uv}(t) = 4t^3(c_s - c_r)^3 + O(t^5)$, the first-order differentiability of $\varphi$ at $0$ gives
 \[
-F_\varphi(U(t)) - F_\varphi(U) = 4\varphi'(0)\,t^3\, P(c) + O(t^4),
+F_\varphi(U(t)) - F_\varphi(U) = 4\varphi'(0)\,t^3\, P(c) + o(t^3),
 \qquad
 P(c) := \sum_{r\to s} W_{rs}(c_s - c_r)^3.
 \]
@@ -564,7 +575,7 @@ For any forward edge $r\to s$ with $W_{rs}>0$, the monomial $c_r^2 c_s$ appears 
 \end{proof}
 
 \begin{remark}[Dynamical Subtlety at the $\SU(4)$ Knife-Edge]
-Unlike $\SU(2)$ and $\SU(3)$ (where every non-synchronized critical point is a strict saddle), $\Z_4$-center equilibria on $\SU(4)$ have vanishing Hessian along inter-cluster directions and escape at third order. Ruling out positive-measure convergence of continuous-time gradient flow to these degenerate cubic saddles is a delicate dynamical question left as Open Problem~\ref{op:su4-flow}.
+Unlike $\SU(2)$ and $\SU(3)$ (where every non-synchronized critical point is a strict saddle, $\mu_c^{\mathrm{strict}} = 0$), even the complete graph $K_n$ hosts $\Z_4$-center equilibria on $\SU(4)$ (e.g.\ $(I_4,\dots,I_4, i I_4)$) whose Hessian vanishes on inter-cluster directions and which escape at third order. Thus $\mu_c^{\mathrm{loc}}(\SU(4)) = 0$ while $\mu_c^{\mathrm{strict}}(\SU(4)) = 1$. Ruling out positive-measure convergence of continuous-time gradient flow to these degenerate cubic saddles is left as Open Problem~\ref{op:su4-flow}.
 \end{remark}
 
 \section{The Sharp $\SU(4)\to\SU(5)$ Center-Trap Phase Transition}
@@ -606,7 +617,7 @@ Because $\Delta_{ij} < d/4$, every edge satisfies $\cos\theta_{ij} > 0$, so ever
 
 \emph{Part 2.} Fix the left-$\SU(d)$ symmetry uniquely by setting $m_1 = 0$ ($U_1 = I_d$; any $Q\in\SU(d)$ fixing $I_d$ satisfies $Q=I_d$). On $K_n$, a non-constant tuple $(0, m_2, \dots, m_n)\in\Z_d^n$ satisfies $\Delta_{ij} < d/4$ for all $i,j$ if and only if all entries $\{0, m_2,\dots,m_n\}$ lie inside some cyclic arc $W_a = \{a, a+1,\dots,a+k-1\}\bmod d$ of length $k = \lfloor(d-1)/4\rfloor + 1$ containing $0$. There are $k$ such windows ($a\in\{-(k-1),\dots,0\}$). Because $2(k-1) < d/2$, any subset of $\Z_d$ contained in two windows $W_a$ and $W_b$ ($a < b$) is contained in every intervening window $W_a, W_{a+1}, \dots, W_b$, and specifically lies in $W_a \cap W_{a+1}$ of size $k-1$. By inclusion--exclusion along this interval structure, the number of tuples $(0, m_2,\dots,m_n)$ lying in $\bigcup_{a=-(k-1)}^0 W_a^{n-1}$ is $k\cdot k^{n-1} - (k-1)\cdot(k-1)^{n-1} = k^n - (k-1)^n$. Subtracting the single synchronized tuple $(0,\dots,0)$ gives~\eqref{eq:kn-count}.
 
-\emph{Part 3.} Immediately follows from~\cite{Markdahl2021MultiplyConnected} since $\pi_1(\PSU(d)) = \Z_d \neq 0$.
+\emph{Part 3.} Under the faithful adjoint representation $\mathrm{Ad}\colon \PSU(d) \hookrightarrow \SO(d^2 - 1)$ acting on $\su(d)$ by conjugation, one has $\tr(\mathrm{Ad}(U)^\top \mathrm{Ad}(V)) = |\tr(U^* V)|^2 - 1$, so maximizing $\sum_{\{i,j\}\in E} w_{ij} |\tr(U_i^* U_j)|^2$ is equivalent to linear synchronization on the embedded multiply-connected compact manifold $\mathrm{Ad}(\PSU(d))$ with $\pi_1(\PSU(d)) = \Z_d \neq 0$, which harbors multistable twisted equilibria on sufficiently long cycles $C_n$ by~\cite{Markdahl2021MultiplyConnected}.
 \end{proof}
 
 \begin{figure}[t]
@@ -616,7 +627,7 @@ Because $\Delta_{ij} < d/4$, every edge satisfies $\cos\theta_{ij} > 0$, so ever
     width=0.86\textwidth,
     height=6.0cm,
     xlabel={Group rank / dimension $d$},
-    ylabel={Global sync threshold $\mu_c(G)$},
+    ylabel={Local-max threshold $\mu_c^{\mathrm{loc}}(G)$},
     xmin=1.5, xmax=10.5,
     ymin=-0.10, ymax=1.18,
     xtick={2,3,4,5,6,7,8,9,10},
@@ -655,7 +666,7 @@ Because $\Delta_{ij} < d/4$, every edge satisfies $\cos\theta_{ij} > 0$, so ever
 \node[right, font=\scriptsize, text=red!75!black, align=left] at (axis cs:5.20, 0.55) {\textbf{Discontinuous jump}\\$\mu_c: 0 \to 1$ at $d=5$\\($\cos\frac{2\pi}{5} = \frac{\sqrt{5}-1}{4} > 0$)};
 \end{axis}
 \end{tikzpicture}
-\caption{The sharp synchronization phase transition among simply-connected compact Lie groups ($\pi_1=0$). Compact symplectic groups $\Sp(d)$ maintain $\mu_c=0$ for all $d\ge 1$ (center $Z=\Z_2$, angle $\pi$), whereas $\SU(d)$ jumps discontinuously from $\mu_c=0$ ($d=2,3,4$) to $\mu_c=1$ for all $d\ge 5$ as the center generator $e^{2\pi i/d}I_d$ enters the open right half-plane.}
+\caption{The sharp synchronization phase transition among simply-connected compact Lie groups ($\pi_1=0$). Compact symplectic groups $\Sp(d)$ maintain $\mu_c^{\mathrm{strict}}=0$ for all $d\ge 1$ (center $Z=\Z_2$, angle $\pi$), whereas $\SU(d)$ transitions from strict-saddle benignness ($d=2,3$) through the zero-local-maxima knife-edge $d=4$ ($\mu_c^{\mathrm{loc}}=0$, $\mu_c^{\mathrm{strict}}=1$) to complete collapse $\mu_c^{\mathrm{loc}}=1$ for all $d\ge 5$ as $e^{2\pi i/d}I_d$ enters the open right half-plane.}
 \label{fig:su-transition}
 \end{figure}
 
@@ -709,7 +720,7 @@ It directly evaluates full basis sums over exact rational Pythagorean frames in 
 Three sharp open problems emerge directly from the canonical Stiefel--Lie dichotomy:
 
 \begin{openproblem}[Closing the Remaining Complex Stiefel Gap $\frac{2}{3}d < r \le d - 1$]
-Theorem~\ref{thm:stiefel-complex} proves $\mu_c(\St_{\C}(r,d)) = 0$ for all $1\le r\le \frac{2}{3}d$, while numerical gradient-ascent probes on $\St_{\C}(3,4)$ and $\St_{\C}(4,5)$ over $C_6$ exhibit no traps. Does $\mu_c(\St_{\C}(r,d)) = 0$ hold for \emph{all} simply-connected complex Stiefel manifolds $1\le r\le d-1$ (note $\St_{\C}(d-1,d)\cong\SU(d)$ as a manifold, yet without the determinant constraint that produces $\Z_d$-center critical points on $\SU(d)$)? What nonlinear or state-dependent test vector field overcomes the $U(1)$-phase obstruction in $T_2^{(2)}$?
+Theorem~\ref{thm:stiefel-complex} proves $\mu_c^{\mathrm{strict}}(\St_{\C}(r,d)) = 0$ for all $1\le r\le \frac{2}{3}d$. Does $\mu_c(\St_{\C}(r,d)) = 0$ hold for \emph{all} simply-connected complex Stiefel manifolds $1\le r\le d-1$ (note $\St_{\C}(d-1,d)\cong\SU(d)$ as a manifold, yet without the determinant constraint that produces $\Z_d$-center critical points on $\SU(d)$)? What nonlinear or state-dependent test vector field overcomes the $U(1)$-phase obstruction in $T_2^{(2)}$?
 \end{openproblem}
 
 \begin{openproblem}[Gradient-Flow Avoidance of Degenerate $\Z_4$-Center Cubic Saddles on $\SU(4)$]\label{op:su4-flow}
@@ -763,6 +774,9 @@ J.~Markdahl, J.~Thunberg, and J.~Gon\c{c}alves, \emph{High-dimensional Kuramoto 
 
 \bibitem{Markdahl2021MultiplyConnected}
 J.~Markdahl, \emph{Synchronization on Riemannian manifolds: Multiply connected implies multistable}, IEEE Trans.\ Automat.\ Control \textbf{66} (2021), no.~9, 4311--4318.
+
+\bibitem{McRaeBoumal2024}
+A.~D.~McRae and N.~Boumal, \emph{Benign landscapes of low-dimensional relaxations for orthogonal synchronization on general graphs}, SIAM J.\ Optim.\ \textbf{34} (2024), no.~3, 2727--2754.
 
 \bibitem{McRae2025}
 A.~D.~McRae, P.~Abdalla, A.~S.~Bandeira, and N.~Boumal, \emph{Nonconvex landscapes for $\mathbb{Z}_2$ synchronization and graph clustering are benign near exact recovery thresholds}, Inf.\ Inference \textbf{14} (2025), iaaf006.
